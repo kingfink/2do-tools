@@ -1,0 +1,11 @@
+{
+  "env": {
+    "UV_CACHE_DIR": ".uv-cache",
+    "UV_INDEX_URL": "https://pypi.org/simple"
+  },
+  "sandbox": {
+    "network": {
+      "allowedDomains": ["pypi.org", "files.pythonhosted.org"]
+    }
+  }
+}
